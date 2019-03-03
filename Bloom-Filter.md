@@ -28,8 +28,7 @@ The more, the slower the bloom filter, and the quicker it fills up. Too few may 
 <h2>Math</h2>
 
  <ul><li>The number of required bits
-
- <math mode="display" display="inline"><mrow>
+ <math><mrow>
   <mi>m</mi> <mo>=</mo> <mo>-</mo>
   <mfrac>
   <mrow><mi>n</mi> <mi>ln</mi> <mi>p</mi></mrow>
